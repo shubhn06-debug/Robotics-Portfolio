@@ -28,6 +28,7 @@ Robotics and hardware prototypes.
 - [360° Security System](01-Robotics/360-Degree-Security-System/) — source and documentation published; developer-tested
 - [AeroSense HID](01-Robotics/AeroSense-HID/) — source and documentation published; developer-tested
 - [RoboRover 3D Command Center](01-Robotics/RoboRover-3D-Command-Center/) — source and documentation published
+- [UltraScan Radar](01-Robotics/UltraScan-Radar/) — source and documentation published; developer-tested
 
 ### [IoT Projects](02-IoT-Projects/)
 Connected systems and sensor-based projects.
