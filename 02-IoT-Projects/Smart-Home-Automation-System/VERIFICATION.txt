@@ -1,0 +1,22 @@
+SMART HOME AUTOMATION SYSTEM — VERIFICATION RECORD
+Date: 2026-09-25 (Asia/Calcutta)
+
+PASS — Dashboard JavaScript parses successfully.
+PASS — Production dashboard defaults to hardware mode and demo mode remains available by query parameter.
+PASS — Embedded dashboard header was generated from the packaged dashboard.
+PASS — ESP8266 gateway routes, proxy contract, PWM validation and original pins passed source checks.
+PASS — ESP32 sensor routes, DHT11/DHT22 selector, automation constants, JSON contract and pins passed source checks.
+PASS — AI-Thinker camera routes, themed page, CORS, static address and pins passed source checks.
+PASS — Documentation includes board selections, libraries, flash order, wiring, power cautions and calibration steps.
+PASS — Local browser preview displayed the camera panel and three board-status rows.
+PASS — Local browser preview contained no testing interfaces and reported no console errors.
+
+NOT RUN — Arduino compilation. The Arduino CLI and board toolchains are not installed in this environment.
+NOT RUN — Physical flashing, sensor readings, electrical load tests and calibration. Hardware was not attached.
+
+Before use with real loads, follow README_FIRST.md and WIRING_AND_PINS.md. Calibrate rain, servo, MPU6050, vibration and ultrasonic settings on the assembled hardware.
+
+
+PORTFOLIO PUBLICATION ADDENDUM
+PASS - The included Node.js package verification was rerun after replacement of the shared Wi-Fi password with a public placeholder.
+DEVELOPER-REPORTED - Shubh Nair confirms Arduino firmware compilation and physical hardware testing were performed on the project. Exact build logs, test results and hardware configuration were not supplied for independent verification. The earlier NOT RUN entries record the original package-generation environment. The portfolio upload itself did not independently compile or flash the hardware.

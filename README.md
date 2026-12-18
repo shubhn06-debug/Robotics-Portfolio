@@ -36,6 +36,7 @@ Connected systems and sensor-based projects.
 - [Smart Building Management System](02-IoT-Projects/Smart-Building-Management-System/) — source and documentation published
 - [Seismic Monitor Pro](02-IoT-Projects/Seismic-Monitor-Pro/) — source and documentation published
 - [OLED Matrix Interface](02-IoT-Projects/OLED-Matrix-Interface/) — source and documentation published
+- [Smart Home Automation System](02-IoT-Projects/Smart-Home-Automation-System/) — source and documentation published
 
 ### [Hardware Simulations](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.
