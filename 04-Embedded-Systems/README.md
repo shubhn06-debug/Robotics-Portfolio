@@ -5,3 +5,4 @@ Microcontroller and communication experiments.
 ## Entries
 
 - [LED Matrix Countdown System](LED-Matrix-Countdown-System/) — source and documentation published; developer-tested
+- [IRON LOCK](IRON-LOCK/) — source and documentation published; developer-tested
