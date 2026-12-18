@@ -12,3 +12,4 @@ Microcontroller and communication experiments.
 - [FORCE PIANO](Force-Piano/) — source and documentation published; developer-tested
 - [TiltSense LED](TiltSense-LED/) — source and documentation published; developer-tested
 - [PulseSense Health Monitor](PulseSense-Health-Monitor/) — source and documentation published; developer-tested
+- [OLED Paddle Arena](OLED-Paddle-Arena/) — source and documentation published; developer-tested
