@@ -8,3 +8,4 @@ Microcontroller and communication experiments.
 - [IRON LOCK](IRON-LOCK/) — source and documentation published; developer-tested
 - [AQUA AI](AQUA-AI/) — source and documentation published; developer-tested
 - [ForceSense LED](ForceSense-LED/) — source and documentation published; developer-tested
+- [SMART FORCE ANALYZER](Smart-Force-Analyzer/) — source and documentation published; developer-tested

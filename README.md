@@ -54,6 +54,7 @@ Microcontroller and communication experiments.
 - [IRON LOCK](04-Embedded-Systems/IRON-LOCK/) — source and documentation published; developer-tested
 - [AQUA AI](04-Embedded-Systems/AQUA-AI/) — source and documentation published; developer-tested
 - [ForceSense LED](04-Embedded-Systems/ForceSense-LED/) — source and documentation published; developer-tested
+- [SMART FORCE ANALYZER](04-Embedded-Systems/Smart-Force-Analyzer/) — source and documentation published; developer-tested
 
 ### [Experiments](05-Experiments/)
 Small prototypes, tests and exploratory builds.
