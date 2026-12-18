@@ -37,6 +37,7 @@ Connected systems and sensor-based projects.
 - [Smart Home Automation System](02-IoT-Projects/Smart-Home-Automation-System/) — source and documentation published
 - [Signal Control Matrix](02-IoT-Projects/Signal-Control-Matrix/) — source and documentation published; developer-tested
 - [ESP32 Tone Studio](02-IoT-Projects/ESP32-Tone-Studio/) — source and documentation published; developer-tested
+- [Climate Telemetry](02-IoT-Projects/Climate-Telemetry/) — source and documentation published; developer-tested
 
 ### [Hardware Simulations](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.

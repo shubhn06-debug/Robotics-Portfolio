@@ -10,3 +10,4 @@ Connected systems and sensor-based projects.
 - [Smart Home Automation System](Smart-Home-Automation-System/) — source and documentation published
 - [Signal Control Matrix](Signal-Control-Matrix/) — source and documentation published; developer-tested
 - [ESP32 Tone Studio](ESP32-Tone-Studio/) — source and documentation published; developer-tested
+- [Climate Telemetry](Climate-Telemetry/) — source and documentation published; developer-tested
