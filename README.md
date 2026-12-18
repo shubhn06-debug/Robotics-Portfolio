@@ -21,7 +21,7 @@ I'm **Shubh Nair**, a B.Sc. Information Technology student and Robotics Project 
 
 ## Project directory
 
-All entries are documentation placeholders until their original files are reviewed and published. A project listed here is not necessarily a completed public release.
+Entries marked pending documentation are placeholders. Entries marked source published include reviewed project files; publication does not imply independent hardware testing or certification.
 
 ### [Robotics](01-Robotics/)
 Robotics and hardware prototypes.
@@ -35,6 +35,7 @@ Connected systems and sensor-based projects.
 - [MineGuard X](02-IoT-Projects/MineGuard-X/) — pending documentation
 - [AgriBot](02-IoT-Projects/AgriBot/) — pending documentation
 - [AgroSmart](02-IoT-Projects/AgroSmart/) — pending documentation
+- [Smart Building Management System](02-IoT-Projects/Smart-Building-Management-System/) — source and documentation published
 
 ### [Hardware Simulations](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.
