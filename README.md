@@ -28,7 +28,7 @@ Robotics and hardware prototypes.
 - [360° Security System](01-Robotics/360-Degree-Security-System/) — pending documentation
 - [RC Vehicles](01-Robotics/RC-Vehicles/) — pending documentation
 - [Gesture-Controlled Robot](01-Robotics/Gesture-Controlled-Robot/) — pending documentation
-- [AeroSense HID](01-Robotics/AeroSense-HID/) — pending documentation
+- [AeroSense HID](01-Robotics/AeroSense-HID/) — source and documentation published; developer-tested
 - [RoboRover 3D Command Center](01-Robotics/RoboRover-3D-Command-Center/) — source and documentation published
 
 ### [IoT Projects](02-IoT-Projects/)
