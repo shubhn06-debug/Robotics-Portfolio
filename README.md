@@ -7,7 +7,7 @@ I'm **Shubh Nair**, a B.Sc. Information Technology student and Robotics Project 
 
 ### Technical focus
 
-- **Microcontrollers:** ESP32, ESP32-C3, ESP32-S3, Arduino Uno
+- **Microcontrollers:** ESP8266(NODEMCU), ESP32-DEV-KIT, ESP32-AI-THINKER-CAM, ESP32-C3-SUPER-MINI, ESP32-S3, Arduino Uno, Arduino Nano, Arduino Mega
 - **Firmware and prototyping:** Arduino IDE, embedded C/C++, sensor integration, OLED displays, motor drivers and servo control
 - **Connectivity:** Wi-Fi, Bluetooth/BLE and LoRa
 - **Software and simulations:** HTML, CSS, JavaScript, browser-based dashboards and interactive simulations
@@ -16,7 +16,11 @@ I'm **Shubh Nair**, a B.Sc. Information Technology student and Robotics Project 
 ### Highlights
 
 - Technical leadership and contributions to 15+ IoT and electronics models through TechVista.
-- Third prize in model making for a 360° security-system prototype.
+- First Prize in Hackathon at Vivek College of Commerce for AGRINOVASS prototype.
+- Second Prize in Internal Smart India Hackathon 2026, Vidyalankar School of Information Technology.
+- Third Prize in Internal Smart India Hackathon 2025, Vidyalankar School of Information Technology.
+- Third Prize in Hackathon at S.I.W.S College for 360° security-system prototype.
+- Third Prize in model making for a 360° security-system prototype in Technotsav Techfest by Nirmala College.
 - Development of hardware-integrated RC and flight simulation projects.
 
 ## Project directory
