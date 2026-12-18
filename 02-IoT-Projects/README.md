@@ -12,3 +12,4 @@ Connected systems and sensor-based projects.
 - [ESP32 Tone Studio](ESP32-Tone-Studio/) — source and documentation published; developer-tested
 - [Climate Telemetry](Climate-Telemetry/) — source and documentation published; developer-tested
 - [ESP8266 Proximity Monitor](ESP8266-Proximity-Monitor/) — source and documentation published; developer-tested
+- [VANGUARD-01](VANGUARD-01/) — source and documentation published; developer-tested
