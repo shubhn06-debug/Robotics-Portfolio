@@ -1,6 +1,6 @@
 # Synth Flight — Alpine Strike
 
-**Hardware Simulations | Phase 8 | ESP32-C3 · MPU6050 · Web Serial · Three.js**
+**Hardware Simulations | Phase 8 | ESP8266 · MPU6050 · Web Serial · Three.js**
 
 Synth Flight is an interactive browser-based flight simulator with a physical motion-sensing controller. Tilt the controller to steer the aircraft and use an active-low push button to fire. The Alpine Strike edition upgrades the Phase 8 visual environment while retaining the existing flight, hardware input, radar and combat logic.
 
@@ -17,7 +17,7 @@ Synth Flight is an interactive browser-based flight simulator with a physical mo
 
 | File | Purpose |
 | --- | --- |
-| [Alpine Strike HTML](Software/Synth_Flight_Phase_8_Alpine_Strike.html) | Original Phase 8 graphics-upgraded release, unchanged |
+| [Alpine Strike HTML](Software/Synth_Flight_Phase_8_Alpine_Strike.html) | Phase 8 graphics-upgraded release with the corrected ESP8266 connection label |
 | [OriginalController.ino](Firmware/OriginalController/OriginalController.ino) | Original developer-supplied Arduino sketch, unchanged |
 | [HoldToFireController.ino](Firmware/HoldToFireController/HoldToFireController.ino) | Optional firmware variant compatible with the published game's firing protocol |
 | [Components.md](Components.md) | Hardware inventory |
@@ -28,7 +28,7 @@ Synth Flight is an interactive browser-based flight simulator with a physical mo
 
 ```mermaid
 flowchart LR
-    MPU["MPU6050"] -->|I2C| ESP["ESP32-C3"]
+    MPU["MPU6050"] -->|I2C| ESP["ESP8266"]
     BTN["Push button"] -->|GPIO2| ESP
     ESP -->|USB serial 115200| WEB["Browser / Web Serial"]
     WEB --> SIM["Flight simulation"]
@@ -50,21 +50,21 @@ The original firmware measures pitch and roll from accelerometer readings using 
 
 ## Dependencies
 
-- Arduino IDE with Arduino ESP32 board support and the appropriate ESP32-C3 board selected.
+- Arduino IDE with Arduino ESP8266 board support and the appropriate ESP8266 board selected.
 - Adafruit MPU6050, Adafruit Unified Sensor and Adafruit BusIO (install via Arduino Library Manager).
-- Standard Wire library included with the ESP32 Arduino core.
+- Standard Wire library included with the ESP8266 Arduino core.
 - Chrome or Edge on a computer with Web Serial and WebGL support.
 - USB data cable and, if required by the board, an appropriate USB serial driver.
 
-Exact tested Arduino core and library versions were not supplied. GPIO4 and GPIO5 are explicit I2C pins in the ESP32 sketch. A classic Arduino Uno does not use this ESP32-specific Wire initialization.
+Exact tested Arduino core and library versions were not supplied. GPIO4 and GPIO5 are explicit I2C pins in the ESP8266 sketch. The sketch uses ESP8266 GPIO numbering.
 
 ## Setup and operation
 
 1. Connect the MPU6050 and push button as described in [Pin_Connections.md](Pin_Connections.md).
-2. Open the compatible sketch in Arduino IDE, select the ESP32-C3 board and connected serial port, compile, and upload. For boards using native USB, enable USB CDC On Boot if required by the selected board core.
+2. Open the compatible sketch in Arduino IDE, select the ESP8266 board and connected serial port, compile, and upload. Use the USB-to-serial interface on your ESP8266 development board.
 3. Download the complete HTML file from GitHub and open it directly in Chrome or Edge. Do not use the GitHub source preview for gameplay.
 4. Close Arduino Serial Monitor or any other program occupying the serial port. Keep the controller stationary in its neutral position during startup and browser calibration.
-5. Select **CONNECT ESP32**, choose the board's serial port, and wait for the connected status.
+5. Select **CONNECT ESP8266**, choose the board's serial port, and wait for the connected status.
 6. Tilt the controller. Use the settings panel to invert either axis if needed. Press and hold the physical push button to fire and release it to stop when using the compatible sketch.
 7. Use **C** to change cameras, **H** to hide/restore the HUD, and the settings button for graphics quality and telemetry.
 
