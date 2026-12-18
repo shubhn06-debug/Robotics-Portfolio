@@ -1,0 +1,96 @@
+#include <LedControl.h>
+
+LedControl lc = LedControl(11, 13, 10, 1);
+
+#define BUZZER 3
+
+byte numbers[10][8] = {
+{
+B00111100,B01000010,B01000110,B01001010,B01010010,B01100010,B01000010,B00111100
+},
+{
+B00011000,B00101000,B01001000,B00001000,B00001000,B00001000,B00001000,B01111110
+},
+{
+B00111100,B01000010,B00000010,B00001100,B00110000,B01000000,B01000000,B01111110
+},
+{
+B00111100,B01000010,B00000010,B00011100,B00000010,B00000010,B01000010,B00111100
+},
+{
+B00000100,B00001100,B00010100,B00100100,B01111110,B00000100,B00000100,B00000100
+},
+{
+B01111110,B01000000,B01111100,B00000010,B00000010,B00000010,B01000010,B00111100
+},
+{
+B00111100,B01000000,B01000000,B01111100,B01000010,B01000010,B01000010,B00111100
+},
+{
+B01111110,B00000010,B00000100,B00001000,B00010000,B00100000,B00100000,B00100000
+},
+{
+B00111100,B01000010,B01000010,B00111100,B01000010,B01000010,B01000010,B00111100
+},
+{
+B00111100,B01000010,B01000010,B00111110,B00000010,B00000010,B00000100,B00111000
+}
+};
+
+void displayNumber(int num)
+{
+  for(int i=0;i<8;i++)
+    lc.setRow(0,i,numbers[num][i]);
+}
+
+void clearMatrix()
+{
+  lc.clearDisplay(0);
+}
+
+void setup()
+{
+  lc.shutdown(0,false);
+  lc.setIntensity(0,10);
+  lc.clearDisplay(0);
+
+  pinMode(BUZZER,OUTPUT);
+}
+
+void loop()
+{
+  for(int i=9;i>=0;i--)
+  {
+    displayNumber(i);
+
+    int beepDelay = map(i,9,0,900,120);
+
+    tone(BUZZER,1200);
+    delay(80);
+    noTone(BUZZER);
+
+    delay(beepDelay);
+  }
+
+  // Explosion Effect
+  for(int j=0;j<10;j++)
+  {
+    lc.setRow(0,0,B11111111);
+    lc.setRow(0,1,B11111111);
+    lc.setRow(0,2,B11111111);
+    lc.setRow(0,3,B11111111);
+    lc.setRow(0,4,B11111111);
+    lc.setRow(0,5,B11111111);
+    lc.setRow(0,6,B11111111);
+    lc.setRow(0,7,B11111111);
+
+    tone(BUZZER,2500);
+    delay(120);
+
+    clearMatrix();
+    noTone(BUZZER);
+    delay(120);
+  }
+
+  delay(1000);
+}

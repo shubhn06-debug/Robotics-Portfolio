@@ -53,6 +53,7 @@ Microcontroller and communication experiments.
 - [ESP32](04-Embedded-Systems/ESP32/) — pending documentation
 - [Arduino](04-Embedded-Systems/Arduino/) — pending documentation
 - [LoRa Communication](04-Embedded-Systems/LoRa-Communication/) — pending documentation
+- [LED Matrix Countdown System](04-Embedded-Systems/LED-Matrix-Countdown-System/) — source and documentation published; developer-tested
 
 ### [Experiments](05-Experiments/)
 Small prototypes, tests and exploratory builds.
