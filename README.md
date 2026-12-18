@@ -36,6 +36,7 @@ Connected systems and sensor-based projects.
 - [AgriBot](02-IoT-Projects/AgriBot/) — pending documentation
 - [AgroSmart](02-IoT-Projects/AgroSmart/) — pending documentation
 - [Smart Building Management System](02-IoT-Projects/Smart-Building-Management-System/) — source and documentation published
+- [Seismic Monitor Pro](02-IoT-Projects/Seismic-Monitor-Pro/) — source and documentation published
 
 ### [Hardware Simulations](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.
