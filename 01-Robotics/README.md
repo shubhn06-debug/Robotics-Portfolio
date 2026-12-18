@@ -8,3 +8,4 @@ Robotics and hardware prototypes.
 - [RC Vehicles](RC-Vehicles/) — pending documentation
 - [Gesture-Controlled Robot](Gesture-Controlled-Robot/) — pending documentation
 - [AeroSense HID](AeroSense-HID/) — pending documentation
+- [RoboRover 3D Command Center](RoboRover-3D-Command-Center/) — source and documentation published
