@@ -14,3 +14,4 @@ Microcontroller and communication experiments.
 - [PulseSense Health Monitor](PulseSense-Health-Monitor/) — source and documentation published; developer-tested
 - [OLED Paddle Arena](OLED-Paddle-Arena/) — source and documentation published; developer-tested
 - [Smart Room Lighting System](Smart-Room-Lighting-System/) — source and documentation published; developer-tested
+- [VORTEX Atmospheric Monitor](VORTEX-Atmospheric-Monitor/) — source and documentation published; developer-tested
