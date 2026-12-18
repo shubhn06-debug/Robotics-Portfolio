@@ -15,3 +15,4 @@ Microcontroller and communication experiments.
 - [OLED Paddle Arena](OLED-Paddle-Arena/) — source and documentation published; developer-tested
 - [Smart Room Lighting System](Smart-Room-Lighting-System/) — source and documentation published; developer-tested
 - [VORTEX Atmospheric Monitor](VORTEX-Atmospheric-Monitor/) — source and documentation published; developer-tested
+- [EnviroGuard Gas & Flame Monitor](EnviroGuard-Gas-Flame-Monitor/) — source and documentation published; developer-tested
