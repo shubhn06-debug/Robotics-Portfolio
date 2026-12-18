@@ -40,6 +40,7 @@ Connected systems and sensor-based projects.
 - [Climate Telemetry](02-IoT-Projects/Climate-Telemetry/) — source and documentation published; developer-tested
 - [ESP8266 Proximity Monitor](02-IoT-Projects/ESP8266-Proximity-Monitor/) — source and documentation published; developer-tested
 - [VANGUARD-01](02-IoT-Projects/VANGUARD-01/) — source and documentation published; developer-tested
+- [Optic Feed_01](02-IoT-Projects/Optic-Feed-01/) — source and documentation published; developer-tested
 
 ### [Hardware Simulations](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.

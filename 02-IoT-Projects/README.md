@@ -13,3 +13,4 @@ Connected systems and sensor-based projects.
 - [Climate Telemetry](Climate-Telemetry/) — source and documentation published; developer-tested
 - [ESP8266 Proximity Monitor](ESP8266-Proximity-Monitor/) — source and documentation published; developer-tested
 - [VANGUARD-01](VANGUARD-01/) — source and documentation published; developer-tested
+- [Optic Feed_01](Optic-Feed-01/) — source and documentation published; developer-tested
