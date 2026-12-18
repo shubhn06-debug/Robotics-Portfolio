@@ -29,6 +29,7 @@ Robotics and hardware prototypes.
 - [AeroSense HID](01-Robotics/AeroSense-HID/) — source and documentation published; developer-tested
 - [RoboRover 3D Command Center](01-Robotics/RoboRover-3D-Command-Center/) — source and documentation published
 - [UltraScan Radar](01-Robotics/UltraScan-Radar/) — source and documentation published; developer-tested
+- [AeroMotion Pan-Tilt Controller](01-Robotics/AeroMotion-Pan-Tilt/) — source and documentation published; developer-tested
 
 ### [IoT Projects](02-IoT-Projects/)
 Connected systems and sensor-based projects.
