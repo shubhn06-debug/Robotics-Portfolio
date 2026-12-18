@@ -16,3 +16,4 @@ Microcontroller and communication experiments.
 - [Smart Room Lighting System](Smart-Room-Lighting-System/) — source and documentation published; developer-tested
 - [VORTEX Atmospheric Monitor](VORTEX-Atmospheric-Monitor/) — source and documentation published; developer-tested
 - [EnviroGuard Gas & Flame Monitor](EnviroGuard-Gas-Flame-Monitor/) — source and documentation published; developer-tested
+- [ClimateDrive Smart Fan Controller](ClimateDrive-Smart-Fan-Controller/) — source and documentation published; developer-tested
