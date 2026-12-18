@@ -60,6 +60,7 @@ Microcontroller and communication experiments.
 - [TiltSense LED](04-Embedded-Systems/TiltSense-LED/) — source and documentation published; developer-tested
 - [PulseSense Health Monitor](04-Embedded-Systems/PulseSense-Health-Monitor/) — source and documentation published; developer-tested
 - [OLED Paddle Arena](04-Embedded-Systems/OLED-Paddle-Arena/) — source and documentation published; developer-tested
+- [Smart Room Lighting System](04-Embedded-Systems/Smart-Room-Lighting-System/) — source and documentation published; developer-tested
 
 ### [Experiments](05-Experiments/)
 Small prototypes, tests and exploratory builds.

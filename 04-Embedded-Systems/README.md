@@ -13,3 +13,4 @@ Microcontroller and communication experiments.
 - [TiltSense LED](TiltSense-LED/) — source and documentation published; developer-tested
 - [PulseSense Health Monitor](PulseSense-Health-Monitor/) — source and documentation published; developer-tested
 - [OLED Paddle Arena](OLED-Paddle-Arena/) — source and documentation published; developer-tested
+- [Smart Room Lighting System](Smart-Room-Lighting-System/) — source and documentation published; developer-tested
