@@ -46,7 +46,7 @@ Connected systems and sensor-based projects.
 
 ### [Hardware Simulations](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.
-- [Combat Flight Simulator](03-Hardware-Simulations/Combat-Flight-Simulator/) — pending documentation
+- [Combat Flight Simulator](03-Hardware-Simulations/Combat-Flight-Simulator/) — source and documentation published; simulated serial validation
 - [RC Car Simulator](03-Hardware-Simulations/RC-Car-Simulator/) — pending documentation
 - [Lunar Landing Simulator](03-Hardware-Simulations/Lunar-Landing-Simulator/) — pending documentation
 
