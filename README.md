@@ -1,2 +1,67 @@
 # Robotics-Portfolio
 A professional portfolio of Robotics, IoT, Embedded Systems, ESP32, Arduino and Hardware-Integrated Simulation Projects.
+
+## About me
+
+I'm **Shubh Nair**, a B.Sc. Information Technology student and Robotics Project Coordinator with hands-on interests in robotics, embedded systems, IoT and hardware-integrated simulations. I enjoy building prototypes, integrating sensors and actuators, troubleshooting hardware and connecting physical controllers to software.
+
+### Technical focus
+
+- **Microcontrollers:** ESP32, ESP32-C3, ESP32-S3, Arduino Uno
+- **Firmware and prototyping:** Arduino IDE, embedded C/C++, sensor integration, OLED displays, motor drivers and servo control
+- **Connectivity:** Wi-Fi, Bluetooth/BLE and LoRa
+- **Software and simulations:** HTML, CSS, JavaScript, browser-based dashboards and interactive simulations
+- **Project coordination:** technical planning, prototyping, testing and documentation
+
+### Highlights
+
+- Technical leadership and contributions to 15+ IoT and electronics models through TechVista.
+- Third prize in model making for a 360° security-system prototype.
+- Development of hardware-integrated RC and flight simulation projects.
+
+## Project directory
+
+All entries are documentation placeholders until their original files are reviewed and published. A project listed here is not necessarily a completed public release.
+
+### [Robotics](01-Robotics/)
+Robotics and hardware prototypes.
+- [360° Security System](01-Robotics/360-Degree-Security-System/) — pending documentation
+- [RC Vehicles](01-Robotics/RC-Vehicles/) — pending documentation
+- [Gesture-Controlled Robot](01-Robotics/Gesture-Controlled-Robot/) — pending documentation
+- [AeroSense HID](01-Robotics/AeroSense-HID/) — pending documentation
+
+### [IoT Projects](02-IoT-Projects/)
+Connected systems and sensor-based projects.
+- [MineGuard X](02-IoT-Projects/MineGuard-X/) — pending documentation
+- [AgriBot](02-IoT-Projects/AgriBot/) — pending documentation
+- [AgroSmart](02-IoT-Projects/AgroSmart/) — pending documentation
+
+### [Hardware Simulations](03-Hardware-Simulations/)
+Browser simulations with hardware-controller integration.
+- [Combat Flight Simulator](03-Hardware-Simulations/Combat-Flight-Simulator/) — pending documentation
+- [RC Car Simulator](03-Hardware-Simulations/RC-Car-Simulator/) — pending documentation
+- [Lunar Landing Simulator](03-Hardware-Simulations/Lunar-Landing-Simulator/) — pending documentation
+
+### [Embedded Systems](04-Embedded-Systems/)
+Microcontroller and communication experiments.
+- [ESP32](04-Embedded-Systems/ESP32/) — pending documentation
+- [Arduino](04-Embedded-Systems/Arduino/) — pending documentation
+- [LoRa Communication](04-Embedded-Systems/LoRa-Communication/) — pending documentation
+
+### [Experiments](05-Experiments/)
+Small prototypes, tests and exploratory builds.
+
+
+### [Documentation](06-Documentation/)
+Portfolio-wide documentation and engineering notes.
+
+
+## Publishing workflow
+
+1. Develop and test the project.
+2. Prepare source, wiring, components, usage notes and relevant media.
+3. Review files for credentials, private information, ownership and accuracy.
+4. Obtain my approval before publishing or updating files.
+5. Publish approved changes with descriptive Git commits.
+
+Project code, documentation and media will be added only after review. No license has been selected yet.
