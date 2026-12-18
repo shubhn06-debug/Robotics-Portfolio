@@ -9,3 +9,4 @@ Connected systems and sensor-based projects.
 - [OLED Matrix Interface](OLED-Matrix-Interface/) — source and documentation published
 - [Smart Home Automation System](Smart-Home-Automation-System/) — source and documentation published
 - [Signal Control Matrix](Signal-Control-Matrix/) — source and documentation published; developer-tested
+- [ESP32 Tone Studio](ESP32-Tone-Studio/) — source and documentation published; developer-tested
