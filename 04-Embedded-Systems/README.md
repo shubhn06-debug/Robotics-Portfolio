@@ -6,3 +6,4 @@ Microcontroller and communication experiments.
 
 - [LED Matrix Countdown System](LED-Matrix-Countdown-System/) — source and documentation published; developer-tested
 - [IRON LOCK](IRON-LOCK/) — source and documentation published; developer-tested
+- [AQUA AI](AQUA-AI/) — source and documentation published; developer-tested

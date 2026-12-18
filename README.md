@@ -52,6 +52,7 @@ Browser simulations with hardware-controller integration.
 Microcontroller and communication experiments.
 - [LED Matrix Countdown System](04-Embedded-Systems/LED-Matrix-Countdown-System/) — source and documentation published; developer-tested
 - [IRON LOCK](04-Embedded-Systems/IRON-LOCK/) — source and documentation published; developer-tested
+- [AQUA AI](04-Embedded-Systems/AQUA-AI/) — source and documentation published; developer-tested
 
 ### [Experiments](05-Experiments/)
 Small prototypes, tests and exploratory builds.
