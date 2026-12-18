@@ -57,6 +57,7 @@ Microcontroller and communication experiments.
 - [SMART FORCE ANALYZER](04-Embedded-Systems/Smart-Force-Analyzer/) — source and documentation published; developer-tested
 - [FORCE PIANO](04-Embedded-Systems/Force-Piano/) — source and documentation published; developer-tested
 - [TiltSense LED](04-Embedded-Systems/TiltSense-LED/) — source and documentation published; developer-tested
+- [PulseSense Health Monitor](04-Embedded-Systems/PulseSense-Health-Monitor/) — source and documentation published; developer-tested
 
 ### [Experiments](05-Experiments/)
 Small prototypes, tests and exploratory builds.
