@@ -1,14 +1,16 @@
-# Synth Flight — Alpine Strike
+# Synth Flight — Zenith Edition
 
 **Hardware Simulations | Phase 8 | ESP8266 · MPU6050 · Web Serial · Three.js**
 
-Synth Flight is an interactive browser-based flight simulator with a physical motion-sensing controller. Tilt the controller to steer the aircraft and use an active-low push button to fire. The Alpine Strike edition upgrades the Phase 8 visual environment while retaining the existing flight, hardware input, radar and combat logic.
+Synth Flight is an interactive browser-based flight simulator with a physical motion-sensing controller. Tilt the controller to steer the aircraft and use an active-low push button to fire. Zenith Edition builds on the Alpine Strike environment with enhanced visual rendering and layered audio while retaining the existing flight, hardware input, radar and combat logic.
 
 ## Features
 
 - Motion-based pitch and roll control, startup neutral calibration, smoothing and in-game axis inversion.
-- USB serial telemetry at 115200 baud and mouse control when disconnected.
+- USB serial telemetry at 115200 baud, mouse control and Spacebar firing when disconnected.
 - Real-time flight graphics with a detailed fighter, twin exhausts, mountain scenery, animated water reflections, city skyline and bridge.
+- Cinematic lighting and bloom, edge smoothing, improved aircraft surfaces, water and terrain, animated harbour traffic, and enhanced combat visual effects.
+- Layered stereo turbine, wind, gunfire, explosions, spatial enemy audio and cockpit alerts, with independent audio mix controls.
 - Target acquisition and lock display, aircraft-relative tactical radar, hostile aircraft, weapon heat and mission progression.
 - Chase, combat and cinematic camera modes, HUD visibility control and four graphics quality presets.
 - Self-contained HTML with embedded graphics, fonts and Three.js. The game can be opened locally without fetching assets.
@@ -17,7 +19,7 @@ Synth Flight is an interactive browser-based flight simulator with a physical mo
 
 | File | Purpose |
 | --- | --- |
-| [Alpine Strike HTML](Software/Synth_Flight_Phase_8_Alpine_Strike.html) | Phase 8 graphics-upgraded release with the corrected ESP8266 connection label |
+| [Zenith Edition HTML](Software/Synth_Flight_Zenith_Edition.html) | Latest standalone graphics and audio upgrade (5.29 MB) |
 | [OriginalController.ino](Firmware/OriginalController/OriginalController.ino) | Original developer-supplied Arduino sketch, unchanged |
 | [HoldToFireController.ino](Firmware/HoldToFireController/HoldToFireController.ino) | Optional firmware variant compatible with the published game's firing protocol |
 | [Components.md](Components.md) | Hardware inventory |
@@ -46,7 +48,7 @@ The original firmware measures pitch and roll from accelerometer readings using 
 | `FIRE_OFF` | Stop firing |
 | `FIRE` | Legacy message emitted by the supplied original sketch; ignored by this HTML |
 
-**Use the HoldToFireController sketch for full compatibility with Alpine Strike.** It sends the button state each sample. This changes only the firing message format; GPIO, calibration, sensor settings, angle calculations, smoothing, baud rate and timing are unchanged. The original sketch is included for source preservation.
+**Use the HoldToFireController sketch for full compatibility with Zenith Edition.** It sends the button state each sample. This changes only the firing message format; GPIO, calibration, sensor settings, angle calculations, smoothing, baud rate and timing are unchanged. The original sketch is included for source preservation.
 
 ## Dependencies
 
@@ -66,14 +68,15 @@ Exact tested Arduino core and library versions were not supplied. GPIO4 and GPIO
 4. Close Arduino Serial Monitor or any other program occupying the serial port. Keep the controller stationary in its neutral position during startup and browser calibration.
 5. Select **CONNECT ESP8266**, choose the board's serial port, and wait for the connected status.
 6. Tilt the controller. Use the settings panel to invert either axis if needed. Press and hold the physical push button to fire and release it to stop when using the compatible sketch.
-7. Use **C** to change cameras, **H** to hide/restore the HUD, and the settings button for graphics quality and telemetry.
+7. Use **C** to change cameras, **H** to hide/restore the HUD, **M** to enable or mute sound, **Space** to fire while disconnected, and the settings button for graphics quality, cinematic effects, audio mixing and telemetry.
 
 ## Validation
 
 | Check | Status |
 | --- | --- |
-| HTML graphics, camera switching, quality presets and mouse fallback | Previously exercised in Chromium |
-| Serial parsing, neutral calibration, inversion and hold-to-fire commands | Previously passed simulated serial tests |
+| HTML graphics, camera switching, quality presets and mouse fallback | Exercised in Chromium; Zenith rendering and quality preset switching checked |
+| Serial parsing, neutral calibration, inversion and hold-to-fire commands | Passed Zenith simulated serial tests at 115200 baud |
+| Audio initialization and synthesized sound output | Verified in Chromium |
 | Original control, flight dynamics, lock and radar sections | Compared against the Phase 8 baseline |
 | Original sketch source | Preserved as supplied |
 | Compatible sketch | Reviewed for protocol matching; compilation and physical testing pending |
