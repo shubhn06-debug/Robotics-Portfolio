@@ -25,9 +25,12 @@ I'm **Shubh Nair**, a B.Sc. Information Technology student and Robotics Project 
 
 ## Project directory
 
+The four categories now also have their own public repositories. Each contains a verified copy of the original project files and documentation. The original folders and project links below remain available in this central portfolio. The repositories are independent copies; future changes are not automatically synchronized.
+
 Entries marked pending documentation are placeholders. Entries marked source published include reviewed project files; publication does not imply independent hardware testing or certification.
 
-### [Robotics](01-Robotics/)
+### [Robotics](https://github.com/shubhn06-debug/Robotics-Projects)
+[Original portfolio folder](01-Robotics/)
 Robotics and hardware prototypes.
 - [360° Security System](01-Robotics/360-Degree-Security-System/) — source and documentation published; developer-tested
 - [AeroSense HID](01-Robotics/AeroSense-HID/) — source and documentation published; developer-tested
@@ -35,7 +38,8 @@ Robotics and hardware prototypes.
 - [UltraScan Radar](01-Robotics/UltraScan-Radar/) — source and documentation published; developer-tested
 - [AeroMotion Pan-Tilt Controller](01-Robotics/AeroMotion-Pan-Tilt/) — source and documentation published; developer-tested
 
-### [IoT Projects](02-IoT-Projects/)
+### [IoT Projects](https://github.com/shubhn06-debug/IoT-Projects)
+[Original portfolio folder](02-IoT-Projects/)
 Connected systems and sensor-based projects.
 - [Smart Building Management System](02-IoT-Projects/Smart-Building-Management-System/) — source and documentation published
 - [Seismic Monitor Pro](02-IoT-Projects/Seismic-Monitor-Pro/) — source and documentation published
@@ -48,13 +52,15 @@ Connected systems and sensor-based projects.
 - [VANGUARD-01](02-IoT-Projects/VANGUARD-01/) — source and documentation published; developer-tested
 - [Optic Feed_01](02-IoT-Projects/Optic-Feed-01/) — source and documentation published; developer-tested
 
-### [Hardware Simulations](03-Hardware-Simulations/)
+### [Hardware Simulations](https://github.com/shubhn06-debug/Hardware-Simulations)
+[Original portfolio folder](03-Hardware-Simulations/)
 Browser simulations with hardware-controller integration.
 - [Combat Flight Simulator](03-Hardware-Simulations/Combat-Flight-Simulator/) — source and documentation published; simulated serial validation
 - [RC Car Simulator](03-Hardware-Simulations/RC-Car-Simulator/) — pending documentation
 - [Lunar Landing Simulator](03-Hardware-Simulations/Lunar-Landing-Simulator/) — pending documentation
 
-### [Embedded Systems](04-Embedded-Systems/)
+### [Embedded Systems](https://github.com/shubhn06-debug/Embedded-Systems)
+[Original portfolio folder](04-Embedded-Systems/)
 Microcontroller and communication experiments.
 - [LED Matrix Countdown System](04-Embedded-Systems/LED-Matrix-Countdown-System/) — source and documentation published; developer-tested
 - [IRON LOCK](04-Embedded-Systems/IRON-LOCK/) — source and documentation published; developer-tested
