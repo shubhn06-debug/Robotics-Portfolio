@@ -57,6 +57,7 @@ Connected systems and sensor-based projects.
 Browser simulations with hardware-controller integration.
 - [Combat Flight Simulator](03-Hardware-Simulations/Combat-Flight-Simulator/) — source and documentation published; simulated serial validation
 - [NAUTICA — Crystal Coast: Final Edition](03-Hardware-Simulations/Nautica-Boat-Simulator/) — complete standalone HTML and original ESP32-C3 dual-joystick firmware
+- [Pacific Pass 7 — Azul Drive](03-Hardware-Simulations/Pacific-Pass-7-Azul-Drive/) — open-world driving and flight simulator with fullscreen, gamepad and optional USB serial input
 
 ### [Embedded Systems](https://github.com/shubhn06-debug/Embedded-Systems)
 [Original portfolio folder](04-Embedded-Systems/)
