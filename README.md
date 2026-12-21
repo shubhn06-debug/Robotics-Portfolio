@@ -58,6 +58,7 @@ Browser simulations with hardware-controller integration.
 - [Combat Flight Simulator](03-Hardware-Simulations/Combat-Flight-Simulator/) — source and documentation published; simulated serial validation
 - [RC Car Simulator](03-Hardware-Simulations/RC-Car-Simulator/) — pending documentation
 - [Lunar Landing Simulator](03-Hardware-Simulations/Lunar-Landing-Simulator/) — pending documentation
+- [NAUTICA — Crystal Coast: Final Edition](03-Hardware-Simulations/Nautica-Boat-Simulator/) — complete standalone HTML and original ESP32-C3 dual-joystick firmware
 
 ### [Embedded Systems](https://github.com/shubhn06-debug/Embedded-Systems)
 [Original portfolio folder](04-Embedded-Systems/)
