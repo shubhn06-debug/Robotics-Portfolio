@@ -1,0 +1,5 @@
+</script><script>
+    async function boot(){
+      const bootHint=document.getElementById('enter-text');
+      bootHint.textContent='Loading materials…';
+      await Promise.all(Object.entries(bundled).map(async ([name,url])=>{const im=new Image();im.src=url;await im.decode();photos[name]=im;}));
